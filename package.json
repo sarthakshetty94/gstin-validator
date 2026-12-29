@@ -8,7 +8,8 @@
     ".": "./src/index.ts"
   },
   "files": [
-    "src"
+    "src",
+    "bin"
   ],
   "scripts": {
     "test": "node --test test/*.test.ts",
@@ -37,5 +38,8 @@
   },
   "bugs": {
     "url": "https://github.com/vinay-tr/gstin-validator/issues"
+  },
+  "bin": {
+    "gstin-validator": "./bin/cli.ts"
   }
 }

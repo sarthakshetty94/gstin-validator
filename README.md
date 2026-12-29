@@ -8,6 +8,13 @@ Validate Indian GSTINs and PANs offline — structure, state code, embedded PAN,
 npm install gstin-validator
 ```
 
+Or run it without writing code:
+
+```bash
+npx gstin-validator 27AAPFU0939F1ZV   # prints the parsed parts, exits 0
+npx gstin-validator 27AAPFU0939F1ZX   # explains the failure, exits 1
+```
+
 ```ts
 import { validateGstin, parseGstin, validatePan } from "gstin-validator";
 
